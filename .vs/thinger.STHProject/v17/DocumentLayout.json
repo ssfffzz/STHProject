@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\1\u4E0A\u4F4D\u673A\u5B66\u4E60\\\u3010\u65B0\u9601\u6559\u80B2\u51683\u518C\u8BFE\u7A0B\u8D44\u6599V7.0612\u3011CSharp\u4E0A\u4F4D\u673A\u4E0E\u901A\u4FE1\u5B9E\u6218\\\u7EC3\u4E60\u7A0B\u5E8F\\thinger.STHProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0097B3AF-7B86-4A4B-9098-4B10AD2CCA5C}|thinger.STHProject\\thinger.STHProject.csproj|h:\\1\u4E0A\u4F4D\u673A\u5B66\u4E60\\\u3010\u65B0\u9601\u6559\u80B2\u51683\u518C\u8BFE\u7A0B\u8D44\u6599v7.0612\u3011csharp\u4E0A\u4F4D\u673A\u4E0E\u901A\u4FE1\u5B9E\u6218\\\u7EC3\u4E60\u7A0B\u5E8F\\thinger.sthproject\\thinger.sthproject\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0097B3AF-7B86-4A4B-9098-4B10AD2CCA5C}|thinger.STHProject\\thinger.STHProject.csproj|solutionrelative:thinger.sthproject\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|thinger.STHProject||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmMain.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "H:\\1\u4E0A\u4F4D\u673A\u5B66\u4E60\\\u3010\u65B0\u9601\u6559\u80B2\u51683\u518C\u8BFE\u7A0B\u8D44\u6599V7.0612\u3011CSharp\u4E0A\u4F4D\u673A\u4E0E\u901A\u4FE1\u5B9E\u6218\\\u7EC3\u4E60\u7A0B\u5E8F\\thinger.STHProject\\thinger.STHProject\\FrmMain.cs",
+              "RelativeDocumentMoniker": "thinger.STHProject\\FrmMain.cs",
+              "ToolTip": "H:\\1\u4E0A\u4F4D\u673A\u5B66\u4E60\\\u3010\u65B0\u9601\u6559\u80B2\u51683\u518C\u8BFE\u7A0B\u8D44\u6599V7.0612\u3011CSharp\u4E0A\u4F4D\u673A\u4E0E\u901A\u4FE1\u5B9E\u6218\\\u7EC3\u4E60\u7A0B\u5E8F\\thinger.STHProject\\thinger.STHProject\\FrmMain.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "thinger.STHProject\\FrmMain.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T14:41:48.241Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "thinger.STHProject",
+              "DocumentMoniker": "H:\\1\u4E0A\u4F4D\u673A\u5B66\u4E60\\\u3010\u65B0\u9601\u6559\u80B2\u51683\u518C\u8BFE\u7A0B\u8D44\u6599V7.0612\u3011CSharp\u4E0A\u4F4D\u673A\u4E0E\u901A\u4FE1\u5B9E\u6218\\\u7EC3\u4E60\u7A0B\u5E8F\\thinger.STHProject\\thinger.STHProject\\thinger.STHProject.csproj",
+              "RelativeDocumentMoniker": "thinger.STHProject\\thinger.STHProject.csproj",
+              "ToolTip": "H:\\1\u4E0A\u4F4D\u673A\u5B66\u4E60\\\u3010\u65B0\u9601\u6559\u80B2\u51683\u518C\u8BFE\u7A0B\u8D44\u6599V7.0612\u3011CSharp\u4E0A\u4F4D\u673A\u4E0E\u901A\u4FE1\u5B9E\u6218\\\u7EC3\u4E60\u7A0B\u5E8F\\thinger.STHProject\\thinger.STHProject\\thinger.STHProject.csproj",
+              "RelativeToolTip": "thinger.STHProject\\thinger.STHProject.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-02-25T14:40:03.094Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
